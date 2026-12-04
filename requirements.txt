@@ -1,0 +1,7 @@
+fastapi==0.115.2
+pydantic==2.4.2
+pydantic-settings==2.0.3
+python-dotenv==1.0.1
+starlette==0.39.2
+uvicorn==0.31.1
+anyio==4.6.0
